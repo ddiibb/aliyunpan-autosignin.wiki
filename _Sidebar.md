@@ -1,1 +1,0 @@
-[GP_TOKEN 获取方法](https://github.com/fgr178707/aliyunpan-automation/wiki/GP_TOKEN-%E8%8E%B7%E5%8F%96%E6%96%B9%E6%B3%95)
