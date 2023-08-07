@@ -1,7 +1,7 @@
 
 快捷导航栏分步:
 
-[仓库和环境变量设置方法](https://github.com/fgr178707/aliyunpan-automation/wiki/%E4%BB%93%E5%BA%93%E5%92%8C%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95)
+[仓库和环境变量设置方法](https://github.com/ddiibb/aliyunpan-autosignin/wiki/%E4%BB%93%E5%BA%93%E5%92%8C%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95)
 
 [GP_TOKEN 获取方法](https://github.com/fgr178707/aliyunpan-automation/wiki/GP_TOKEN-%E8%8E%B7%E5%8F%96%E6%96%B9%E6%B3%95)
 
